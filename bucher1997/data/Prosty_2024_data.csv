@@ -1,0 +1,56 @@
+﻿Study,Line,Intolerant to TMP,Class,Drugs,N,PCP,PCP-Related Mortality,All-Cause Mortality,Toxoplasmosis,Bacterial Infection,Toxicity
+"Anglaret, 1999",Primary,No,No Treatment/Placebo,Placebo,270,0,0,46,6,104,0
+"Anglaret, 1999",Primary,No,TMP-SMX,TMP-SMX,271,0,0,41,1,50,2
+"Antinori, 1995",Primary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,68,4,,,2,,3
+"Antinori, 1995",Primary,No,DBR,Dapsone-Pyrimethamine,63,9,,,1,,7
+"Antinori, 1995",Primary,No,TMP-SMX,TMP-SMX,66,1,,,2,,7
+"Blum, 1992",Primary,No,DBR,Dapsone ,47,1,0,1,,,20
+"Blum, 1992",Primary,No,TMP-SMX,TMP-SMX,39,1,0,0,,,20
+"Bozzette, 1995",Primary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,278,54,,,9,112,11
+"Bozzette, 1995",Primary,No,DBR,Dapsone,288,41,,,6,117,58
+"Bozzette, 1995",Primary,No,TMP-SMX,TMP-SMX,276,42,,,9,98,75
+"Chan, 1999",Mixed,TMP-SMX Intolerant,Aerosolized Pentamidine,Aerosolized Pentamidine,186,31,4,36,,,13
+"Chan, 1999",Mixed,TMP-SMX Intolerant,Atovaquone,Atovaquone,363,86,15,69,,,75
+"El-Sadr, 1998",Mixed,TMP-SMX Intolerant,Atovaquone,Atovaquone,536,122,,232,,,133
+"El-Sadr, 1998",Mixed,TMP-SMX Intolerant,DBR,Dapsone-Pyrimethamine,521,135,,208,,,137
+"Fischl, 1988",Primary,No,No Treatment/Placebo,No Treatment,30,16,8,28,,,0
+"Fischl, 1988",Primary,No,TMP-SMX,TMP-SMX,30,4,0,18,,,5
+"Girard, 1993",Primary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,176,10,0,41,32,,3
+"Girard, 1993",Primary,No,DBR,Dapsone-Pyrimethamine,173,10,1,45,19,,42
+"Hardy, 1992",Secondary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,156,36,2,47,6,38,6
+"Hardy, 1992",Secondary,No,TMP-SMX,TMP-SMX,154,14,3,43,4,19,42
+"Hirschel, 1991",Primary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,114,8,0,13,,,4
+"Hirschel, 1991",Primary,No,No Treatment/Placebo,Placebo ,109,23,0,12,,,1
+"Jensen, 1993",Primary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,105,15,2,19,1,,0
+"Jensen, 1993",Primary,No,No Treatment/Placebo,No Treatment,104,32,3,24,2,,0
+"Lidman, 1994",Primary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,61,8,,19,4,,2
+"Lidman, 1994",Primary,No,No Treatment/Placebo,No Treatment,60,19,,13,0,,0
+"Mallolas, 1993",Primary,No,Aerosolized Pentamidine,Aerosolized Pentamidine - Pyrimethamine,108,5,1,17,3,,0
+"Mallolas, 1993",Primary,No,DBR,Dapsone-Pyrimethamine,116,8,1,20,3,,6
+"Mallolas, 1993",Primary,No,TMP-SMX,TMP-SMX-Pyrimethamine,107,3,1,18,3,,10
+"May, 1994",Primary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,106,5,,28,9,,5
+"May, 1994",Primary,No,TMP-SMX,TMP-SMX,108,2,,32,10,,33
+"Maynart, 2001",Primary,No,No Treatment/Placebo,Placebo,49,0,0,12,0,,
+"Maynart, 2001",Primary,No,TMP-SMX,TMP-SMX,51,0,0,10,0,,
+"Montaner, 1991",Secondary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,84,5,0,3,2,,
+"Montaner, 1991",Secondary,No,No Treatment/Placebo,Placebo,78,27,1,4,1,,
+"Nielsen, 1995",Secondary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,47,8,1,,5,,4
+"Nielsen, 1995",Secondary,No,TMP-SMX,TMP-SMX,47,1,1,,1,,8
+"Opravil, 1995",Mixed,No,Aerosolized Pentamidine,Aerosolized Pentamidine,242,13,3,73,20,,10
+"Opravil, 1995",Mixed,No,DBR,Dapsone-Pyrimethamine,291,12,1,77,14,,87
+"Payen, 1997",Primary,No,DBR,Dapsone,96,13,,25,7,,6
+"Payen, 1997",Primary,No,Pyrimethamine-Sulfadoxine,Pyrimethamine-Sulfadoxine,97,15,,22,6,,5
+"Podzamczer, 1993",Primary,No,DBR,Dapsone-Pyrimethamine,85,13,2,15,2,,2
+"Podzamczer, 1993",Primary,No,TMP-SMX,TMP-SMX,81,3,0,14,3,,10
+"Podzamczer, 1995",Primary,No,DBR,Dapsone-Pyrimethamine,96,6,,14,2,17,9
+"Podzamczer, 1995",Primary,No,TMP-SMX,TMP-SMX,104,0,,15,1,12,10
+"Rizzardi, 1996",Primary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,101,6,,30,10,,4
+"Rizzardi, 1996",Primary,No,TMP-SMX,TMP-SMX,95,5,,18,8,,41
+"Salmon-Ceron, 1995",Secondary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,103,12,,22,19,,1
+"Salmon-Ceron, 1995",Secondary,No,DBR,Dapsone,93,5,,39,18,,19
+"Schneider, 1992",Primary,No,Aerosolized Pentamidine,Aerosolized Pentamidine,71,6,0,8,,,2
+"Schneider, 1992",Primary,No,TMP-SMX,TMP-SMX,142,0,0,10,,,35
+"Slavin, 1992",Mixed,No,Aerosolized Pentamidine,Aerosolized Pentamidine,46,8,0,4,2,,
+"Slavin, 1992",Mixed,No,DBR,Dapsone,50,9,0,4,2,,
+"Torres, 1993",Mixed,No,Aerosolized Pentamidine,Aerosolized Pentamidine,152,15,,,6,,3
+"Torres, 1993",Mixed,No,DBR,Dapsone,126,15,,,0,,14
